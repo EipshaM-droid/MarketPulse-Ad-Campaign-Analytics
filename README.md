@@ -160,11 +160,11 @@ MarketPulse-Ad-Campaign-Analytics/
 │   └── README.md
 │   
 ├── Screenshots/
-│   ├── README.md
-|   ├── 01_CMO_Dashboard.png
-│   ├── 02_Campaign_Performance.png
-│   ├── 03_Audience_Insights.png
-│   └── 04_Creative_Funnel_Analysis.png
+│   ├──  01_CMO_Dashboard.png
+|   ├──  02_Campaign_Performance.png
+│   ├──  03_Audience_Insights.png 
+│   ├──  04_Creative_Funnel_Analysis.png
+│   └── README.md
 | 
 ├── Dataset/
 │   ├── dim_campaigns.csv
