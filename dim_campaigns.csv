@@ -1,0 +1,51 @@
+campaign_id,campaign_name,client_industry,platform,campaign_objective,start_date,end_date,daily_budget_inr,target_audience,campaign_status
+CMP001,Fitness_Awareness_01,Fitness,Instagram,Traffic,2026-01-14,2026-03-06,2874.76,35-44,Completed
+CMP002,Beauty_Leads_02,Fashion,Facebook,Conversions,2026-04-27,2026-05-25,2185.42,18-24,Paused
+CMP003,Fashion_Traffic_03,Fitness,Instagram,Traffic,2026-04-09,2026-05-14,1407.0,25-34,Completed
+CMP004,Fashion_Awareness_04,Beauty,Facebook,Leads,2026-03-07,2026-04-15,1234.29,25-34,Completed
+CMP005,Fitness_Awareness_05,Fitness,Facebook,Traffic,2026-03-06,2026-04-15,3268.11,All Adults,Completed
+CMP006,Technology_Conversions_06,Fitness,Instagram,Traffic,2026-05-09,2026-05-31,1516.49,All Adults,Completed
+CMP007,Beauty_Awareness_07,Fitness,Facebook,Conversions,2026-01-13,2026-02-24,4685.5,18-24,Completed
+CMP008,Beauty_Traffic_08,Technology,Instagram,Conversions,2026-04-15,2026-05-12,3240.46,All Adults,Completed
+CMP009,Fashion_Awareness_09,Education,Instagram,Traffic,2026-01-31,2026-03-22,2256.85,18-24,Completed
+CMP010,Technology_Traffic_10,Technology,Instagram,Conversions,2026-01-15,2026-03-04,3281.85,35-44,Completed
+CMP011,Fitness_Conversions_11,Fashion,Instagram,Traffic,2026-03-20,2026-05-16,895.78,All Adults,Completed
+CMP012,Fashion_Conversions_12,Fitness,Instagram,Leads,2026-05-27,2026-07-16,4825.95,All Adults,Completed
+CMP013,Technology_Leads_13,Education,Facebook,Conversions,2026-04-21,2026-05-26,2825.67,18-24,Completed
+CMP014,Home & Lifestyle_Awareness_14,Education,Facebook,Traffic,2026-04-25,2026-06-23,4087.49,All Adults,Paused
+CMP015,Home & Lifestyle_Traffic_15,Education,Facebook,Leads,2026-04-18,2026-05-25,1147.47,18-24,Completed
+CMP016,Fitness_Conversions_16,Education,Instagram,Traffic,2026-04-28,2026-06-01,2843.96,35-44,Completed
+CMP017,Food & Beverage_Leads_17,Beauty,Facebook,Awareness,2026-03-18,2026-05-14,2860.97,25-34,Completed
+CMP018,Fashion_Traffic_18,Beauty,Facebook,Awareness,2026-01-20,2026-02-24,4738.87,25-34,Completed
+CMP019,Home & Lifestyle_Leads_19,Fashion,Facebook,Traffic,2026-05-06,2026-05-30,3201.26,18-24,Paused
+CMP020,Beauty_Awareness_20,Beauty,Facebook,Conversions,2026-03-09,2026-04-17,2788.66,All Adults,Completed
+CMP021,Education_Awareness_21,Education,Facebook,Awareness,2026-03-17,2026-05-08,1921.3,25-34,Completed
+CMP022,Food & Beverage_Leads_22,Technology,Facebook,Traffic,2026-02-25,2026-03-25,2192.59,35-44,Completed
+CMP023,Technology_Leads_23,Technology,Instagram,Leads,2026-01-28,2026-03-08,2986.82,25-34,Completed
+CMP024,Home & Lifestyle_Awareness_24,Education,Instagram,Awareness,2026-05-20,2026-06-15,2643.43,25-34,Paused
+CMP025,Fitness_Conversions_25,Fitness,Instagram,Leads,2026-04-28,2026-06-15,890.77,All Adults,Completed
+CMP026,Technology_Awareness_26,Education,Facebook,Traffic,2026-04-07,2026-05-17,4270.43,18-24,Paused
+CMP027,Education_Awareness_27,Beauty,Instagram,Conversions,2026-03-02,2026-04-05,4563.88,35-44,Completed
+CMP028,Technology_Leads_28,Fitness,Facebook,Leads,2026-05-04,2026-06-03,1389.05,35-44,Completed
+CMP029,Home & Lifestyle_Leads_29,Technology,Instagram,Leads,2026-03-23,2026-05-05,3126.95,25-34,Completed
+CMP030,Technology_Traffic_30,Technology,Instagram,Awareness,2026-03-08,2026-04-24,1256.02,25-34,Completed
+CMP031,Fitness_Awareness_31,Education,Instagram,Traffic,2026-03-09,2026-05-06,3623.41,18-24,Completed
+CMP032,Beauty_Traffic_32,Education,Facebook,Conversions,2026-02-04,2026-03-14,1981.18,All Adults,Completed
+CMP033,Home & Lifestyle_Leads_33,Beauty,Facebook,Awareness,2026-01-14,2026-02-10,3569.58,All Adults,Paused
+CMP034,Beauty_Traffic_34,Education,Instagram,Conversions,2026-03-25,2026-05-18,3853.38,18-24,Completed
+CMP035,Home & Lifestyle_Awareness_35,Fitness,Facebook,Traffic,2026-05-14,2026-06-29,4028.32,18-24,Paused
+CMP036,Education_Leads_36,Food & Beverage,Facebook,Leads,2026-01-10,2026-02-28,1252.51,18-24,Paused
+CMP037,Education_Leads_37,Technology,Facebook,Leads,2026-05-09,2026-06-02,4647.25,18-24,Completed
+CMP038,Fashion_Leads_38,Beauty,Facebook,Traffic,2026-05-05,2026-06-07,1766.9,All Adults,Completed
+CMP039,Food & Beverage_Traffic_39,Food & Beverage,Facebook,Traffic,2026-02-11,2026-04-03,957.13,All Adults,Completed
+CMP040,Fitness_Leads_40,Education,Facebook,Leads,2026-04-05,2026-05-29,3130.38,18-24,Completed
+CMP041,Fitness_Awareness_41,Home & Lifestyle,Instagram,Awareness,2026-01-25,2026-03-04,2357.87,35-44,Paused
+CMP042,Technology_Traffic_42,Fashion,Instagram,Leads,2026-04-24,2026-06-16,4285.12,18-24,Completed
+CMP043,Technology_Traffic_43,Fashion,Instagram,Awareness,2026-04-16,2026-06-09,4194.66,25-34,Completed
+CMP044,Fashion_Conversions_44,Food & Beverage,Facebook,Leads,2026-02-23,2026-03-31,2131.98,35-44,Completed
+CMP045,Education_Leads_45,Home & Lifestyle,Instagram,Leads,2026-01-11,2026-03-08,4802.18,35-44,Completed
+CMP046,Fitness_Traffic_46,Fitness,Facebook,Awareness,2026-05-26,2026-06-27,2021.85,All Adults,Paused
+CMP047,Fitness_Leads_47,Beauty,Facebook,Conversions,2026-03-08,2026-04-07,2963.24,18-24,Completed
+CMP048,Home & Lifestyle_Awareness_48,Fashion,Facebook,Traffic,2026-05-14,2026-07-01,1875.05,18-24,Completed
+CMP049,Fashion_Awareness_49,Fitness,Facebook,Conversions,2026-04-12,2026-05-28,4731.38,25-34,Completed
+CMP050,Home & Lifestyle_Leads_50,Beauty,Instagram,Awareness,2026-04-27,2026-05-23,1491.35,25-34,Completed

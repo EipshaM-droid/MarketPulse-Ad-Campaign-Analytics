@@ -1,0 +1,201 @@
+creative_id,campaign_id,creative_name,ad_format,creative_theme,cta_type
+CR001,CMP001,CMP001_Creative_1,Video,Offer-led,Shop Now
+CR002,CMP001,CMP001_Creative_2,Carousel,Educational,Shop Now
+CR003,CMP001,CMP001_Creative_3,Story,Product Demo,Shop Now
+CR004,CMP001,CMP001_Creative_4,Story,Product Demo,Book Now
+CR005,CMP002,CMP002_Creative_1,Image,Product Demo,Learn More
+CR006,CMP002,CMP002_Creative_2,Image,Offer-led,Sign Up
+CR007,CMP002,CMP002_Creative_3,Carousel,Product Demo,Learn More
+CR008,CMP002,CMP002_Creative_4,Video,Offer-led,Shop Now
+CR009,CMP003,CMP003_Creative_1,Image,Offer-led,Learn More
+CR010,CMP003,CMP003_Creative_2,Video,Offer-led,Shop Now
+CR011,CMP003,CMP003_Creative_3,Story,Educational,Book Now
+CR012,CMP003,CMP003_Creative_4,Carousel,Offer-led,Shop Now
+CR013,CMP004,CMP004_Creative_1,Story,Educational,Learn More
+CR014,CMP004,CMP004_Creative_2,Story,Educational,Book Now
+CR015,CMP004,CMP004_Creative_3,Story,Lifestyle,Sign Up
+CR016,CMP004,CMP004_Creative_4,Video,Educational,Learn More
+CR017,CMP005,CMP005_Creative_1,Story,Offer-led,Sign Up
+CR018,CMP005,CMP005_Creative_2,Video,Offer-led,Book Now
+CR019,CMP005,CMP005_Creative_3,Image,Customer Testimonial,Learn More
+CR020,CMP005,CMP005_Creative_4,Carousel,Offer-led,Sign Up
+CR021,CMP006,CMP006_Creative_1,Image,Product Demo,Book Now
+CR022,CMP006,CMP006_Creative_2,Video,Lifestyle,Sign Up
+CR023,CMP006,CMP006_Creative_3,Video,Lifestyle,Learn More
+CR024,CMP006,CMP006_Creative_4,Story,Product Demo,Shop Now
+CR025,CMP007,CMP007_Creative_1,Image,Educational,Shop Now
+CR026,CMP007,CMP007_Creative_2,Image,Product Demo,Book Now
+CR027,CMP007,CMP007_Creative_3,Story,Educational,Sign Up
+CR028,CMP007,CMP007_Creative_4,Video,Product Demo,Learn More
+CR029,CMP008,CMP008_Creative_1,Story,Offer-led,Learn More
+CR030,CMP008,CMP008_Creative_2,Story,Educational,Sign Up
+CR031,CMP008,CMP008_Creative_3,Carousel,Educational,Sign Up
+CR032,CMP008,CMP008_Creative_4,Video,Offer-led,Sign Up
+CR033,CMP009,CMP009_Creative_1,Video,Lifestyle,Learn More
+CR034,CMP009,CMP009_Creative_2,Image,Educational,Sign Up
+CR035,CMP009,CMP009_Creative_3,Carousel,Customer Testimonial,Learn More
+CR036,CMP009,CMP009_Creative_4,Video,Educational,Book Now
+CR037,CMP010,CMP010_Creative_1,Image,Educational,Shop Now
+CR038,CMP010,CMP010_Creative_2,Video,Customer Testimonial,Shop Now
+CR039,CMP010,CMP010_Creative_3,Carousel,Educational,Learn More
+CR040,CMP010,CMP010_Creative_4,Video,Lifestyle,Sign Up
+CR041,CMP011,CMP011_Creative_1,Carousel,Lifestyle,Sign Up
+CR042,CMP011,CMP011_Creative_2,Video,Educational,Learn More
+CR043,CMP011,CMP011_Creative_3,Video,Educational,Book Now
+CR044,CMP011,CMP011_Creative_4,Video,Customer Testimonial,Learn More
+CR045,CMP012,CMP012_Creative_1,Story,Educational,Shop Now
+CR046,CMP012,CMP012_Creative_2,Video,Customer Testimonial,Shop Now
+CR047,CMP012,CMP012_Creative_3,Image,Offer-led,Book Now
+CR048,CMP012,CMP012_Creative_4,Carousel,Customer Testimonial,Shop Now
+CR049,CMP013,CMP013_Creative_1,Carousel,Customer Testimonial,Book Now
+CR050,CMP013,CMP013_Creative_2,Carousel,Product Demo,Learn More
+CR051,CMP013,CMP013_Creative_3,Story,Lifestyle,Shop Now
+CR052,CMP013,CMP013_Creative_4,Image,Product Demo,Learn More
+CR053,CMP014,CMP014_Creative_1,Story,Product Demo,Sign Up
+CR054,CMP014,CMP014_Creative_2,Image,Lifestyle,Learn More
+CR055,CMP014,CMP014_Creative_3,Story,Offer-led,Book Now
+CR056,CMP014,CMP014_Creative_4,Carousel,Offer-led,Sign Up
+CR057,CMP015,CMP015_Creative_1,Carousel,Educational,Learn More
+CR058,CMP015,CMP015_Creative_2,Story,Customer Testimonial,Sign Up
+CR059,CMP015,CMP015_Creative_3,Story,Product Demo,Book Now
+CR060,CMP015,CMP015_Creative_4,Story,Educational,Learn More
+CR061,CMP016,CMP016_Creative_1,Carousel,Product Demo,Shop Now
+CR062,CMP016,CMP016_Creative_2,Video,Offer-led,Learn More
+CR063,CMP016,CMP016_Creative_3,Image,Lifestyle,Book Now
+CR064,CMP016,CMP016_Creative_4,Video,Lifestyle,Shop Now
+CR065,CMP017,CMP017_Creative_1,Story,Customer Testimonial,Book Now
+CR066,CMP017,CMP017_Creative_2,Video,Educational,Sign Up
+CR067,CMP017,CMP017_Creative_3,Video,Educational,Sign Up
+CR068,CMP017,CMP017_Creative_4,Video,Offer-led,Learn More
+CR069,CMP018,CMP018_Creative_1,Carousel,Product Demo,Book Now
+CR070,CMP018,CMP018_Creative_2,Carousel,Customer Testimonial,Shop Now
+CR071,CMP018,CMP018_Creative_3,Story,Educational,Learn More
+CR072,CMP018,CMP018_Creative_4,Image,Lifestyle,Learn More
+CR073,CMP019,CMP019_Creative_1,Image,Product Demo,Learn More
+CR074,CMP019,CMP019_Creative_2,Video,Educational,Learn More
+CR075,CMP019,CMP019_Creative_3,Video,Lifestyle,Shop Now
+CR076,CMP019,CMP019_Creative_4,Image,Lifestyle,Shop Now
+CR077,CMP020,CMP020_Creative_1,Story,Offer-led,Shop Now
+CR078,CMP020,CMP020_Creative_2,Carousel,Product Demo,Sign Up
+CR079,CMP020,CMP020_Creative_3,Story,Customer Testimonial,Learn More
+CR080,CMP020,CMP020_Creative_4,Video,Lifestyle,Sign Up
+CR081,CMP021,CMP021_Creative_1,Video,Lifestyle,Sign Up
+CR082,CMP021,CMP021_Creative_2,Story,Educational,Sign Up
+CR083,CMP021,CMP021_Creative_3,Video,Product Demo,Sign Up
+CR084,CMP021,CMP021_Creative_4,Video,Product Demo,Sign Up
+CR085,CMP022,CMP022_Creative_1,Image,Offer-led,Sign Up
+CR086,CMP022,CMP022_Creative_2,Story,Offer-led,Sign Up
+CR087,CMP022,CMP022_Creative_3,Carousel,Product Demo,Sign Up
+CR088,CMP022,CMP022_Creative_4,Video,Educational,Learn More
+CR089,CMP023,CMP023_Creative_1,Story,Offer-led,Shop Now
+CR090,CMP023,CMP023_Creative_2,Story,Product Demo,Book Now
+CR091,CMP023,CMP023_Creative_3,Story,Product Demo,Learn More
+CR092,CMP023,CMP023_Creative_4,Story,Offer-led,Sign Up
+CR093,CMP024,CMP024_Creative_1,Video,Educational,Shop Now
+CR094,CMP024,CMP024_Creative_2,Story,Lifestyle,Learn More
+CR095,CMP024,CMP024_Creative_3,Image,Offer-led,Sign Up
+CR096,CMP024,CMP024_Creative_4,Story,Customer Testimonial,Sign Up
+CR097,CMP025,CMP025_Creative_1,Carousel,Lifestyle,Sign Up
+CR098,CMP025,CMP025_Creative_2,Story,Offer-led,Learn More
+CR099,CMP025,CMP025_Creative_3,Carousel,Customer Testimonial,Book Now
+CR100,CMP025,CMP025_Creative_4,Carousel,Offer-led,Sign Up
+CR101,CMP026,CMP026_Creative_1,Carousel,Product Demo,Book Now
+CR102,CMP026,CMP026_Creative_2,Story,Customer Testimonial,Sign Up
+CR103,CMP026,CMP026_Creative_3,Carousel,Offer-led,Sign Up
+CR104,CMP026,CMP026_Creative_4,Video,Lifestyle,Book Now
+CR105,CMP027,CMP027_Creative_1,Story,Educational,Shop Now
+CR106,CMP027,CMP027_Creative_2,Carousel,Educational,Book Now
+CR107,CMP027,CMP027_Creative_3,Image,Offer-led,Book Now
+CR108,CMP027,CMP027_Creative_4,Carousel,Product Demo,Sign Up
+CR109,CMP028,CMP028_Creative_1,Story,Customer Testimonial,Sign Up
+CR110,CMP028,CMP028_Creative_2,Story,Lifestyle,Sign Up
+CR111,CMP028,CMP028_Creative_3,Story,Product Demo,Learn More
+CR112,CMP028,CMP028_Creative_4,Image,Lifestyle,Book Now
+CR113,CMP029,CMP029_Creative_1,Story,Educational,Shop Now
+CR114,CMP029,CMP029_Creative_2,Image,Customer Testimonial,Learn More
+CR115,CMP029,CMP029_Creative_3,Carousel,Educational,Sign Up
+CR116,CMP029,CMP029_Creative_4,Carousel,Lifestyle,Book Now
+CR117,CMP030,CMP030_Creative_1,Video,Product Demo,Learn More
+CR118,CMP030,CMP030_Creative_2,Image,Product Demo,Learn More
+CR119,CMP030,CMP030_Creative_3,Video,Educational,Shop Now
+CR120,CMP030,CMP030_Creative_4,Video,Lifestyle,Shop Now
+CR121,CMP031,CMP031_Creative_1,Image,Product Demo,Shop Now
+CR122,CMP031,CMP031_Creative_2,Image,Educational,Shop Now
+CR123,CMP031,CMP031_Creative_3,Video,Product Demo,Book Now
+CR124,CMP031,CMP031_Creative_4,Image,Educational,Book Now
+CR125,CMP032,CMP032_Creative_1,Carousel,Educational,Book Now
+CR126,CMP032,CMP032_Creative_2,Video,Product Demo,Shop Now
+CR127,CMP032,CMP032_Creative_3,Image,Educational,Shop Now
+CR128,CMP032,CMP032_Creative_4,Image,Lifestyle,Learn More
+CR129,CMP033,CMP033_Creative_1,Carousel,Lifestyle,Sign Up
+CR130,CMP033,CMP033_Creative_2,Image,Product Demo,Learn More
+CR131,CMP033,CMP033_Creative_3,Carousel,Customer Testimonial,Learn More
+CR132,CMP033,CMP033_Creative_4,Image,Customer Testimonial,Shop Now
+CR133,CMP034,CMP034_Creative_1,Image,Offer-led,Sign Up
+CR134,CMP034,CMP034_Creative_2,Image,Product Demo,Learn More
+CR135,CMP034,CMP034_Creative_3,Video,Lifestyle,Shop Now
+CR136,CMP034,CMP034_Creative_4,Carousel,Educational,Sign Up
+CR137,CMP035,CMP035_Creative_1,Video,Lifestyle,Book Now
+CR138,CMP035,CMP035_Creative_2,Image,Product Demo,Shop Now
+CR139,CMP035,CMP035_Creative_3,Story,Product Demo,Learn More
+CR140,CMP035,CMP035_Creative_4,Story,Lifestyle,Book Now
+CR141,CMP036,CMP036_Creative_1,Carousel,Customer Testimonial,Sign Up
+CR142,CMP036,CMP036_Creative_2,Story,Educational,Book Now
+CR143,CMP036,CMP036_Creative_3,Story,Lifestyle,Learn More
+CR144,CMP036,CMP036_Creative_4,Image,Product Demo,Learn More
+CR145,CMP037,CMP037_Creative_1,Story,Product Demo,Sign Up
+CR146,CMP037,CMP037_Creative_2,Image,Product Demo,Shop Now
+CR147,CMP037,CMP037_Creative_3,Image,Product Demo,Shop Now
+CR148,CMP037,CMP037_Creative_4,Carousel,Product Demo,Sign Up
+CR149,CMP038,CMP038_Creative_1,Story,Lifestyle,Sign Up
+CR150,CMP038,CMP038_Creative_2,Story,Educational,Shop Now
+CR151,CMP038,CMP038_Creative_3,Image,Lifestyle,Sign Up
+CR152,CMP038,CMP038_Creative_4,Carousel,Lifestyle,Learn More
+CR153,CMP039,CMP039_Creative_1,Video,Lifestyle,Sign Up
+CR154,CMP039,CMP039_Creative_2,Story,Customer Testimonial,Book Now
+CR155,CMP039,CMP039_Creative_3,Carousel,Customer Testimonial,Shop Now
+CR156,CMP039,CMP039_Creative_4,Carousel,Lifestyle,Book Now
+CR157,CMP040,CMP040_Creative_1,Story,Customer Testimonial,Learn More
+CR158,CMP040,CMP040_Creative_2,Carousel,Product Demo,Book Now
+CR159,CMP040,CMP040_Creative_3,Video,Educational,Learn More
+CR160,CMP040,CMP040_Creative_4,Image,Lifestyle,Learn More
+CR161,CMP041,CMP041_Creative_1,Video,Lifestyle,Book Now
+CR162,CMP041,CMP041_Creative_2,Carousel,Lifestyle,Sign Up
+CR163,CMP041,CMP041_Creative_3,Video,Product Demo,Shop Now
+CR164,CMP041,CMP041_Creative_4,Video,Educational,Sign Up
+CR165,CMP042,CMP042_Creative_1,Carousel,Lifestyle,Book Now
+CR166,CMP042,CMP042_Creative_2,Carousel,Educational,Learn More
+CR167,CMP042,CMP042_Creative_3,Carousel,Lifestyle,Book Now
+CR168,CMP042,CMP042_Creative_4,Story,Lifestyle,Sign Up
+CR169,CMP043,CMP043_Creative_1,Story,Offer-led,Learn More
+CR170,CMP043,CMP043_Creative_2,Video,Product Demo,Shop Now
+CR171,CMP043,CMP043_Creative_3,Story,Offer-led,Sign Up
+CR172,CMP043,CMP043_Creative_4,Carousel,Customer Testimonial,Shop Now
+CR173,CMP044,CMP044_Creative_1,Carousel,Product Demo,Book Now
+CR174,CMP044,CMP044_Creative_2,Video,Product Demo,Sign Up
+CR175,CMP044,CMP044_Creative_3,Carousel,Educational,Learn More
+CR176,CMP044,CMP044_Creative_4,Carousel,Offer-led,Shop Now
+CR177,CMP045,CMP045_Creative_1,Carousel,Offer-led,Sign Up
+CR178,CMP045,CMP045_Creative_2,Video,Educational,Shop Now
+CR179,CMP045,CMP045_Creative_3,Carousel,Offer-led,Learn More
+CR180,CMP045,CMP045_Creative_4,Story,Educational,Book Now
+CR181,CMP046,CMP046_Creative_1,Carousel,Product Demo,Book Now
+CR182,CMP046,CMP046_Creative_2,Video,Lifestyle,Book Now
+CR183,CMP046,CMP046_Creative_3,Story,Offer-led,Book Now
+CR184,CMP046,CMP046_Creative_4,Story,Product Demo,Sign Up
+CR185,CMP047,CMP047_Creative_1,Video,Lifestyle,Shop Now
+CR186,CMP047,CMP047_Creative_2,Story,Educational,Book Now
+CR187,CMP047,CMP047_Creative_3,Image,Product Demo,Book Now
+CR188,CMP047,CMP047_Creative_4,Carousel,Product Demo,Book Now
+CR189,CMP048,CMP048_Creative_1,Image,Product Demo,Sign Up
+CR190,CMP048,CMP048_Creative_2,Story,Customer Testimonial,Shop Now
+CR191,CMP048,CMP048_Creative_3,Story,Product Demo,Sign Up
+CR192,CMP048,CMP048_Creative_4,Story,Educational,Learn More
+CR193,CMP049,CMP049_Creative_1,Story,Offer-led,Book Now
+CR194,CMP049,CMP049_Creative_2,Story,Lifestyle,Learn More
+CR195,CMP049,CMP049_Creative_3,Video,Educational,Learn More
+CR196,CMP049,CMP049_Creative_4,Image,Educational,Shop Now
+CR197,CMP050,CMP050_Creative_1,Carousel,Offer-led,Book Now
+CR198,CMP050,CMP050_Creative_2,Carousel,Product Demo,Book Now
+CR199,CMP050,CMP050_Creative_3,Video,Product Demo,Shop Now
+CR200,CMP050,CMP050_Creative_4,Video,Educational,Learn More
